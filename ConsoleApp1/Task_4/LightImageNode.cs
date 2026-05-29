@@ -1,4 +1,5 @@
-﻿public interface IImageLoadStrategy
+﻿// Task 4: Strategy pattern - Image loading strategy
+public interface IImageLoadStrategy
 {
     string Load(string href);
 }
