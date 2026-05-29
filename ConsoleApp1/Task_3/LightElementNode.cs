@@ -1,4 +1,5 @@
-﻿public abstract class LightNode
+﻿// Task 3: Observer pattern - EventListener implementation
+public abstract class LightNode
 {
     public abstract string OuterHTML { get; }
     public abstract string InnerHTML { get; }
